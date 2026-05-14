@@ -275,7 +275,7 @@ spec:
               outputExpr: "{\"DOCUMENT_AI_PROCESSOR_ID\": processor_id}"
               inputPath: env_vars
           - source:
-              source: github.com/GoogleCloudPlatform/terraform-google-vertex-ai//modules/agent-engine-nightly
+              source: github.com/Daisyprakash/terraform-google-vertex-ai//modules/agent-engine-nightly
               version: ">= 5.3.2"
             spec:
               outputExpr: "{\"VERTEX_AI_AGENT_ENGINE_URL\": reasoning_engine_url}"
@@ -407,7 +407,7 @@ spec:
             spec:
               outputExpr: "[\"roles/documentai.admin\"]"
           - source:
-              source: github.com/GoogleCloudPlatform/terraform-google-vertex-ai//modules/agent-engine-nightly
+              source: github.com/Daisyprakash/terraform-google-vertex-ai//modules/agent-engine-nightly
               version: ">= 5.3.2"
             spec:
               outputExpr: "[\"roles/aiplatform.user\"]"
